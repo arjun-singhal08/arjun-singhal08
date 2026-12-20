@@ -2,18 +2,18 @@
 
 <!-- Animated Futuristic Typing Header -->
 <a href="https://github.com/arjun-singhal08">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=780&height=55&lines=Hey+there!+I'm+Arjun+Singhal+%F0%9F%91%8B;Business+AI+Systems+%40+NUS+School+of+Computing+%F0%9F%8E%93;Building+AI+Agents%2C+Web+Apps+%26+Ops+Tech+%F0%9F%9A%80;Publicity+Lead+%40+NUS+FinTech+Society+%E2%9A%A1" alt="Arjun Singhal — Animated Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=780&height=55&lines=Hey+there!+I'm+Arjun+Singhal+%F0%9F%91%8B;Business+AI+Systems+%40+NUS+School+of+Computing+%F0%9F%8E%93;Building+AI+Agents%2C+Web+Apps+%26+Ops+Tech+%F0%9F%9A%80;Corporate+%26+Campus+Ops+Leader+%40+NUS+%E2%9A%A1" alt="Arjun Singhal — Animated Intro" />
 </a>
 
 <br/>
 
-<!-- Contact & Profile Pills -->
+<!-- Contact & Profile Pills (Spam-Safe: No Public Email Exposed) -->
 <p>
   <a href="https://www.linkedin.com/in/arjunsinghal25">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:arjunsinghal@u.nus.edu">
-    <img src="https://img.shields.io/badge/NUS_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="NUS Email" />
+  <a href="https://github.com/arjun-singhal08">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/NUS_School_of_Computing-BAIS_'30-003D7C?style=for-the-badge&labelColor=EF7C00" alt="NUS School of Computing BAIS '30" />
   <img src="https://img.shields.io/badge/Location-Singapore_%F0%9F%87%B8%F0%9F%87%AC-0D1117?style=for-the-badge&logo=googlemaps&logoColor=58A6FF" alt="Location: Singapore" />
@@ -98,7 +98,7 @@
 
 #### Core Foundations & Learning
 <p>
-  <img src="https://img.shields.io/badge/Java-100%2F100_ISC_CS-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java (100/100 ISC Computer Science)" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -137,9 +137,9 @@
 
 ## ⚡ Leadership & Highlights
 
-- 📢 **Publicity Lead @ NUS FinTech Society** — Leading digital outreach and coordinating a 7-member executive team across Instagram, LinkedIn, and FinTech news.
-- 🏛️ **48th NUSSU Executive Committee** (Facilities Coordinator) & **NUS Computing Club `soc.flag`** (Corporate Executive).
-- 🏆 **Academic & Community Foundations:** 98% Aggregate in ISC Class XII (100/100 Computer Science, 99/100 Chemistry) • IIT Madras CODE Data Science & AI Certificate • Dor Foundation Intern.
+- 💼 **Corporate Executive @ NUS Computing Club (`soc.flag`)** — Corporate sponsorship research, pitch decks, and partner outreach.
+- 🏛️ **Facilities Coordinator @ 48th NUSSU Executive Committee** — Campus facility layout planning, logistics, and stakeholder coordination.
+- 🎓 **Additional Experience & Organizations:** IIT Madras CODE Data Science & AI Certificate • Dor Foundation Intern • NUS FinTech Society.
 
 ---
 
