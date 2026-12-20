@@ -34,27 +34,27 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍱 MakeQ — Hackathon Food Queue &amp; Logistics Engine</h3>
-      <p>Smart hackathon meal queue and redemption engine built to eliminate bottlenecks in high-throughput event operations.</p>
+      <h3>🎟️ MakeQ — Event &amp; Hackathon Digital Token Engine</h3>
+      <p>Flagship event queue &amp; digital token management system for fair, line-free food orders, merchandise drops, and prize distribution at hackathons and competitions.</p>
       <p><code>Flask</code> • <code>SQLAlchemy</code> • <code>PostgreSQL</code></p>
       <p>
         <a href="https://arjun-singhal08.onrender.com">
           <img src="https://img.shields.io/badge/%F0%9F%9A%80_Live_Demo-0D1117?style=for-the-badge&labelColor=1F6FEB&color=58A6FF" alt="Live Demo" />
         </a>
-        <a href="https://github.com/arjun-singhal08/makeq-hackathon-logistics">
+        <a href="https://github.com/arjun-singhal08/makeq">
           <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>⚖️ RydeResolve — Multi-Agent AI Dispute Review Dashboard</h3>
-      <p>Multi-agent ride-hailing dispute dashboard pairing advocate and judge LLM agents with automatic low-confidence human escalation.</p>
+      <p>Multi-agent ride-hailing dispute dashboard pairing Rider Advocate, Driver Advocate, and Judge LLM agents with automatic low-confidence human escalation.</p>
       <p><code>FastAPI</code> • <code>React</code> • <code>Tailwind</code> • <code>Groq LLM</code></p>
       <p>
         <a href="https://ryderesolve-ui.onrender.com">
           <img src="https://img.shields.io/badge/%F0%9F%9A%80_Live_Demo-0D1117?style=for-the-badge&labelColor=1F6FEB&color=58A6FF" alt="Live Demo" />
         </a>
-        <a href="https://github.com/arjun-singhal08/rogue-vector-ryde">
+        <a href="https://github.com/arjun-singhal08/ryderesolve-ai">
           <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
         </a>
       </p>
@@ -63,20 +63,20 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🚆 Senlytics — Rail Fleet Predictive Maintenance (LTA NebulaX 2026)</h3>
-      <p>Autonomous, physics-grounded health monitoring suite predicting faults across four independent rail subsystems.</p>
+      <p>Autonomous, physics-grounded health monitoring suite predicting faults across structural bogies, HVAC, rail corrugation, and train doors.</p>
       <p><code>Python</code> • <code>Streamlit</code> • <code>LightGBM</code> • <code>Plotly</code></p>
       <p>
         <a href="https://senlytics-rail.streamlit.app">
           <img src="https://img.shields.io/badge/%F0%9F%9A%80_Live_Demo-0D1117?style=for-the-badge&labelColor=1F6FEB&color=58A6FF" alt="Live Demo" />
         </a>
-        <a href="https://github.com/arjun-singhal08/cache-me-if-you-can-ps3">
+        <a href="https://github.com/arjun-singhal08/senlytics-rail-ai">
           <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🧋 SoC Study Break — Mobile RSVP &amp; Waitlist Check-In</h3>
-      <p>Lightweight mobile-first RSVP, cap-tracking, and door waitlist check-in app built for NUS School of Computing Student Life events.</p>
+      <p>Mobile-first RSVP, NUSNET ID check-in, 150-cup waitlist, and live anti-screenshot redemption pass built for NUS School of Computing events.</p>
       <p><code>HTML5</code> • <code>Tailwind CSS</code> • <code>JavaScript</code></p>
       <p>
         <a href="https://arjun-singhal08.github.io/soc-boba-checkin/">
